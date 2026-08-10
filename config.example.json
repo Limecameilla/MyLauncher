@@ -1,0 +1,18 @@
+{
+  "ms_client_id": "",
+  "theme": "dark",
+  "glass": true,
+  "accent": "#3DDC84",
+  "language": "zh_CN",
+  "default_instance": "default",
+  "java_path": "",
+  "memory": 4096,
+  "memory_auto": true,
+  "download_source": "auto",
+  "game_root": "",
+  "version_isolation": true,
+  "download_threads": 32,
+  "wallpaper": "",
+  "frosted": 55,
+  "memory_optimize": false
+}

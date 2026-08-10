@@ -1,0 +1,4 @@
+# 开发 / 打包工具（非运行必需）
+pyinstaller>=6.0
+pytest>=7.0
+ruff>=0.4
