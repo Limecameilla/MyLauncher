@@ -1,25 +1,35 @@
-# MyLauncher · Minecraft Java Edition Launcher
+﻿# MyLauncher — Minecraft Java Edition Launcher
 
-A portable **Python + PySide6 (Qt)** Minecraft Java Edition launcher.
-Supports downloading/launching vanilla and popular mod loaders, Microsoft account sign-in,
-Mod / Shader / Resource Pack / Modpack downloads, multi-instance management, memory optimization,
-a glassmorphism UI, custom wallpapers, and skin / cape management.
+A portable **Python + PySide6 (Qt)** Minecraft Java Edition launcher. It supports
+downloading/launching vanilla and popular mod loaders, Microsoft account sign-in,
+Mod / Shader / Resource Pack / Modpack downloads, multi-instance management,
+memory optimization, a glassmorphism UI, custom wallpapers, and skin / cape management.
 
-> This is a personal open-source project. It is not affiliated with Mojang, Microsoft, PCL,
-> HMCL, Prism, or Modrinth. It contains no cracking, piracy, or paid-content unlock features.
+> ⚠️ **Please read this first**
+>
+> This project is **immature**. It is an early, experimental launcher written by a
+> hobbyist (not a professional software team), and a **large part of the code was
+> written with the assistance of AI**. Expect rough edges, missing edge cases,
+> and possible bugs. Use it at your own risk, and please back up your
+> `.minecraft` data before letting it manage your game files.
+>
+> This is a personal open-source project. It is **not affiliated with Mojang,
+> Microsoft, PCL, HMCL, Prism, or Modrinth**, and it contains **no cracking,
+> piracy, or paid-content unlock features**.
 
 ---
 
 ## Features
 
-- **Game download & launch**: Vanilla / Forge / NeoForge / Fabric / Quilt / OptiFine — all official
-  versions sorted newest → oldest; built-in common-version fallback when offline
-- **Microsoft account sign-in**: device-code flow (no localhost callback needed); you can use your
-  own Azure app Client ID, or set it via the `MYLAUNCHER_MS_CLIENT_ID` environment variable
+- **Game download & launch**: Vanilla / Forge / NeoForge / Fabric / Quilt / OptiFine —
+  all official versions sorted newest → oldest, with built-in common-version fallback when offline
+- **Microsoft account sign-in**: device-code flow (no localhost callback needed);
+  you can use your own Azure app Client ID, or set it via the `MYLAUNCHER_MS_CLIENT_ID`
+  environment variable
 - **Resource download**: browse & download Mods / Shaders / Resource Packs / Modpacks
   (Modrinth official source + MCIM mirror fallback)
-- **Multi-instance management**: each instance has its own `.minecraft` directory with independent
-  memory settings and version isolation
+- **Multi-instance management**: each instance has its own `.minecraft` directory with
+  independent memory settings and version isolation
 - **Memory optimization**: automatic optimal memory allocation + JVM tuning flags (G1 GC, etc.)
 - **Faster downloads**: multi-threaded concurrency + segmented downloads for large files
   (direct → system-proxy fallback, BMCLAPI CN mirror first)
@@ -58,8 +68,8 @@ pip install -r requirements.txt
 python main.py
 ```
 
-> You can also double-click `启动.bat` on Windows (it creates the venv and installs
-> dependencies on first run automatically).
+> On Windows you can also double-click `启动.bat` — it creates the venv and installs
+> dependencies automatically on first run.
 
 ## Configuration
 
@@ -156,3 +166,7 @@ Thanks to all the authors:
 - [PyInstaller](https://pyinstaller.org/) (GPL + exception)
 - [BMCLAPI](https://bmclapi.bangbang93.com) (by bangbang93) — CN download mirror
 - [Modrinth](https://modrinth.com) — resource data source
+
+---
+
+*This README was also written with AI assistance. If you find mistakes, feel free to open an issue or a PR — it would honestly help.*
